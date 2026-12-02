@@ -2,11 +2,8 @@
 <a href="https://linkedin.com/in/
 molase-micaa"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-IT professional with a profound interest in technology and loves to solve complex problems. 
-
-## Objective
-
-My experience in Information Technology and Customer service has led me to develop a passion for Tech Support and Cybersecurity. 
+## IT Professional
+Leveraging my degree to learn cybersecurity and protect others from rising cyber threats.
 
 ## Skills
 
