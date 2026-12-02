@@ -11,7 +11,7 @@ Leveraging my degree to learn cybersecurity and protect others from rising cyber
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
 | Hardware and Network Troubleshooting          | <a href="https://github.com/molasemicaa-sketch/Windows-IT-support-Case-Studies"> IT Support Case Studies </a>|
-| System Administration| <a href="https://drive.google.com/drive/folders/1awBPssiAnnah1ZTO_9xbZDXFaXkG6hIN?usp=sharing"> Client-Server Homelab</a>|
+| System Administration| <a href="https://github.com/sinNUMpi-ni-mica451/System-Administration"> Client-Server Homelab</a>|
 | Network Traffic Analysis       | <a href=""> Wireshark Packet Captures|
 | Web Design | <a href= "https://github.com/molasemicaa-sketch/Web-Design-Projects" >Web Design Projects</a> |
 
