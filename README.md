@@ -16,8 +16,6 @@ My experience in Information Technology and Customer service has led me to devel
 | Hardware and Network Troubleshooting          | <a href="https://github.com/molasemicaa-sketch/Windows-IT-support-Case-Studies"> IT Support Case Studies </a>|
 | System Administration| <a href="https://drive.google.com/drive/folders/1awBPssiAnnah1ZTO_9xbZDXFaXkG6hIN?usp=sharing"> Client-Server Homelab</a>|
 | Network Traffic Analysis       | <a href=""> Wireshark Packet Captures|
-| Incident Response Planning and Execution      | SOC Automation Lab|
-| Case Management with TheHive                  | SOC Automation Lab|
 | Web Design | <a href= "https://github.com/molasemicaa-sketch/Web-Design-Projects" >Web Design Projects</a> |
 
 ## Tools
