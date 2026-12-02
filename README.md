@@ -9,7 +9,7 @@ IT professional with a profound interest in technology and loves to solve comple
 My experience in Information Technology and Customer service has led me to develop a passion for Tech Support and Cybersecurity. 
 
 ## Skills
-[Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
+
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
